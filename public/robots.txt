@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://background.gotodev.ma
+
+# Sitemaps
+Sitemap: https://background.gotodev.ma/sitemap.xml

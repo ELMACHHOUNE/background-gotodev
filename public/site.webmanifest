@@ -1,0 +1,19 @@
+{
+  "name": "GoToDev",
+  "short_name": "GoToTheme",
+  "description": "Modern CSS background patterns and gradients generator",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/gotodev.webp",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "categories": ["web", "design", "tools", "productivity"]
+}
