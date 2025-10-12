@@ -1,7 +1,8 @@
+/* eslint-disable jsx-a11y/alt-text */
 "use client";
 
 import React, { useState, useRef, useEffect } from "react";
-import { Heart, ChevronUp, Globe, Wrench, Image } from "lucide-react"; // added Wrench, Image
+import { Heart, ChevronUp, Globe, Wrench, Image } from "lucide-react"; 
 
 interface SupportDropdownProps {
   theme?: "light" | "dark";
@@ -131,7 +132,7 @@ const SupportDropdown: React.FC<SupportDropdownProps> = ({
             `}
           >
             <div className="w-7 h-7 sm:w-8 sm:h-8 bg-emerald-600 rounded-lg flex items-center justify-center">
-              <Image className="w-3 sm:w-4 h-3 sm:h-4 text-white" />
+              <Image className="w-3 sm:w-4 h-3 sm:h-4 text-white"  />
             </div>
             <span className="font-medium text-sm sm:text-base">
               imgconvert.gotodev.ma
