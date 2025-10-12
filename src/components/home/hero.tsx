@@ -56,7 +56,7 @@ export default function Hero({
         {/* Badge */}
         <div className="mb-6 sm:mb-8 md:mb-10 flex justify-center">
           <a
-            href={APP_CONFIG.GITHUB_URL}
+            href={APP_CONFIG.REPO_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex"
@@ -73,7 +73,7 @@ export default function Hero({
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
               </div>
-              <span className="font-medium">GoToDev Open Source</span>
+              <span className="font-medium">GoToTheme Open Source</span>
               <Github className="h-3 w-3" />
               <span className="hidden sm:inline-flex items-center">
                 Star on GitHub
@@ -222,7 +222,7 @@ export default function Hero({
               }`}
             >
               <Github className="h-4 sm:h-5 w-4 sm:w-5" />
-              Star on GitHub
+              Follow on GitHub
             </Button>
           </a>
         </div>
