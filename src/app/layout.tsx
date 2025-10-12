@@ -9,7 +9,7 @@ import { ThemeProvider } from "@/components/providers/theme-provider";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://background.gotodev.ma"),
-  title: "Pattern Craft - Modern Background Patterns & Gradients Snippets",
+  title: "GoToTheme - Modern Background Patterns & Gradients Snippets",
   description:
     "Create stunning websites with our curated collection of 100+ modern CSS background patterns and gradients for your websites and apps. Easily copy and paste into your next project. Crafted with modern CSS and Tailwind for seamless integration.",
   keywords: [
@@ -106,8 +106,8 @@ export const metadata: Metadata = {
     "pattern background css",
 
     // Brand keywords
-    "pattern craft",
-    "pattern craft background",
+    "GoToTheme",
+    "GoToTheme background",
     "background gotodev",
     "gotodev background",
 
@@ -154,7 +154,7 @@ export const metadata: Metadata = {
     { name: "MOHAMED EL MACHHOUNE", url: "https://github.com/ELMACHHOUNE" },
   ],
   creator: "MOHAMED EL MACHHOUNE",
-  publisher: "Pattern Craft",
+  publisher: "GoToTheme",
 
   robots: {
     index: true,
@@ -172,18 +172,18 @@ export const metadata: Metadata = {
   },
   manifest: "/site.webmanifest",
   openGraph: {
-    title: "Pattern Craft - Modern Background Patterns & Gradients Snippets",
+    title: "GoToTheme - Modern Background Patterns & Gradients Snippets",
     description:
       "Explore a 100+ collection of handcrafted background patterns and gradients. Perfect for modern websites. Easy to use and customize.",
     url: "https://background.gotodev.ma",
-    siteName: "Pattern Craft",
+    siteName: "GoToTheme",
     type: "website",
     images: [
       {
         url: "/og-banner.png",
         width: 1200,
         height: 630,
-        alt: "Pattern Craft – Modern Background Patterns and Gradients Snippets",
+        alt: "GoToTheme – Modern Background Patterns and Gradients Snippets",
       },
     ],
   },
@@ -272,7 +272,7 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "WebSite",
-              name: "Pattern Craft",
+              name: "GoToTheme",
               url: "https://background.gotodev.ma/",
             }),
           }}
@@ -284,7 +284,7 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "WebApplication",
-              name: "Pattern Craft",
+              name: "GoToTheme",
               description:
                 "Modern CSS background patterns and gradients generator",
               url: "https://background.gotodev.ma",
@@ -311,156 +311,8 @@ export default function RootLayout({
               inLanguage: "en-US",
               isAccessibleForFree: true,
               keywords:
-                "CSS, background patterns, gradients, web design, tailwind css",
-              screenshot: [
-                {
-                  "@type": "ImageObject",
-                  contentUrl:
-                    "https://background.gotodev.ma/snapshots/screenshot-1.png",
-                  description:
-                    "Pattern Craft - Modern Background Patterns & Gradients Snippets",
-                },
-                {
-                  "@type": "ImageObject",
-                  contentUrl:
-                    "https://background.gotodev.ma/snapshots/screenshot-2.png",
-                  description:
-                    "Pattern Craft - Modern Background Patterns & Gradients Snippets",
-                },
-                {
-                  "@type": "ImageObject",
-                  contentUrl:
-                    "https://background.gotodev.ma/snapshots/screenshot-3.png",
-                  description:
-                    "Pattern Craft - Modern Background Patterns & Gradients Snippets",
-                },
-                {
-                  "@type": "ImageObject",
-                  contentUrl:
-                    "https://background.gotodev.ma/snapshots/screenshot-4.png",
-                  description:
-                    "Pattern Craft - Modern Background Patterns & Gradients Snippets",
-                },
-                {
-                  "@type": "ImageObject",
-                  contentUrl:
-                    "https://background.gotodev.ma/snapshots/screenshot-5.png",
-                  description:
-                    "Pattern Craft - Modern Background Patterns & Gradients Snippets",
-                },
-                {
-                  "@type": "ImageObject",
-                  contentUrl:
-                    "https://background.gotodev.ma/snapshots/screenshot-6.png",
-                  description:
-                    "Pattern Craft - Modern Background Patterns & Gradients Snippets",
-                },
-                {
-                  "@type": "ImageObject",
-                  contentUrl:
-                    "https://background.gotodev.ma/snapshots/screenshot-7.png",
-                  description:
-                    "Pattern Craft - Modern Background Patterns & Gradients Snippets",
-                },
-                {
-                  "@type": "ImageObject",
-                  contentUrl:
-                    "https://background.gotodev.ma/snapshots/screenshot-8.png",
-                  description:
-                    "Pattern Craft - Modern Background Patterns & Gradients Snippets",
-                },
-                {
-                  "@type": "ImageObject",
-                  contentUrl:
-                    "https://background.gotodev.ma/snapshots/screenshot-9.png",
-                  description:
-                    "Pattern Craft - Modern Background Patterns & Gradients Snippets",
-                },
-                {
-                  "@type": "ImageObject",
-                  contentUrl:
-                    "https://background.gotodev.ma/snapshots/screenshot-10.png",
-                  description:
-                    "Pattern Craft - Modern Background Patterns & Gradients Snippets",
-                },
-                {
-                  "@type": "ImageObject",
-                  contentUrl:
-                    "https://background.gotodev.ma/snapshots/screenshot-11.png",
-                  description:
-                    "Pattern Craft - Modern Background Patterns & Gradients Snippets",
-                },
-                {
-                  "@type": "ImageObject",
-                  contentUrl:
-                    "https://background.gotodev.ma/snapshots/screenshot-12.png",
-                  description:
-                    "Pattern Craft - Modern Background Patterns & Gradients Snippets",
-                },
-                {
-                  "@type": "ImageObject",
-                  contentUrl:
-                    "https://background.gotodev.ma/snapshots/screenshot-13.png",
-                  description:
-                    "Pattern Craft - Modern Background Patterns & Gradients Snippets",
-                },
-                {
-                  "@type": "ImageObject",
-                  contentUrl:
-                    "https://background.gotodev.ma/snapshots/screenshot-14.png",
-                  description:
-                    "Pattern Craft - Modern Background Patterns & Gradients Snippets",
-                },
-                {
-                  "@type": "ImageObject",
-                  contentUrl:
-                    "https://background.gotodev.ma/snapshots/screenshot-15.png",
-                  description:
-                    "Pattern Craft - Modern Background Patterns & Gradients Snippets",
-                },
-                {
-                  "@type": "ImageObject",
-                  contentUrl:
-                    "https://background.gotodev.ma/snapshots/screenshot-16.png",
-                  description:
-                    "Pattern Craft - Modern Background Patterns & Gradients Snippets",
-                },
-                {
-                  "@type": "ImageObject",
-                  contentUrl:
-                    "https://background.gotodev.ma/snapshots/screenshot-17.png",
-                  description:
-                    "Pattern Craft - Modern Background Patterns & Gradients Snippets",
-                },
-                {
-                  "@type": "ImageObject",
-                  contentUrl:
-                    "https://background.gotodev.ma/snapshots/screenshot-18.png",
-                  description:
-                    "Pattern Craft - Modern Background Patterns & Gradients Snippets",
-                },
-                {
-                  "@type": "ImageObject",
-                  contentUrl:
-                    "https://background.gotodev.ma/snapshots/screenshot-19.png",
-                  description:
-                    "Pattern Craft - Modern Background Patterns & Gradients Snippets",
-                },
-                {
-                  "@type": "ImageObject",
-                  contentUrl:
-                    "https://background.gotodev.ma/snapshots/screenshot-20.png",
-                  description:
-                    "Pattern Craft - Modern Background Patterns & Gradients Snippets",
-                },
-                {
-                  "@type": "ImageObject",
-                  contentUrl:
-                    "https://background.gotodev.ma/snapshots/screenshot-21.png",
-                  description:
-                    "Pattern Craft - Modern Background Patterns & Gradients Snippets",
-                },
-              ],
+                "CSS, background patterns, gradients, web design, tailwind css, background ui, background gotodev, elmachhoune, gotodev for backgrounds, background ui gotodev",
+
               softwareVersion: "2.0.0",
               aggregateRating: {
                 "@type": "AggregateRating",
@@ -471,7 +323,6 @@ export default function RootLayout({
               },
               sameAs: [
                 "https://github.com/ELMACHHOUNE",
-                "https://x.com/meghtrix",
                 "https://background.gotodev.ma",
               ],
               featureList: [

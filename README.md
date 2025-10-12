@@ -1,4 +1,4 @@
-<!-- # Pattern Craft -->
+<!-- # GoToTheme -->
 
 > _**For developers, by a developer. Design that slaps⚡**_
 
@@ -21,15 +21,15 @@
 
 ---
 
-## Visit: **[Pattern Craft](https://background.gotodev.ma)**
+## Visit: **[GoToTheme](https://background.gotodev.ma)**
 
 > _**Note: This project does not provide plain HTML or vanilla CSS snippets. All code is optimized for JSX (React/Next.js) and Tailwind CSS.**_  
 > [Learn more in this announcement.](https://github.com/ELMACHHOUNE)
 
-## Pattern Craft in the Wild!!!
+## GoToTheme in the Wild!!!
 
 <p align="left"> 
-Curious where Pattern Craft is getting featured, shared, talk about or appreciated? 
+Curious where GoToTheme is getting featured, shared, talk about or appreciated? 
 </br>
 Check out this growing list of shoutouts, showcases, and love from the community:  
 </br>
@@ -121,7 +121,6 @@ These snippets work great for:
 - Landing pages
 - Cards and sections
 - Background art
-
 
 ## Customization
 
