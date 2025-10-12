@@ -180,9 +180,9 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/og-banner.png",
-        width: 1200,
-        height: 630,
+        url: "/gotodev2.webp",
+        width: 500,
+        height: 500,
         alt: "GoToTheme – Modern Background Patterns and Gradients Snippets",
       },
     ],
