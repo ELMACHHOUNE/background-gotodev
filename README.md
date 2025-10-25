@@ -1,6 +1,6 @@
 <!-- # GoToTheme -->
 
-> _**For developers, by a developer. Design that slaps⚡**_
+> _**For developers, by a developer. Design that slaps (Moroccan edition)⚡**_
 
 <div align="center">
   <br><br>
